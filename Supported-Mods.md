@@ -1,7 +1,5 @@
 # Supported mods
 
-**English** | [Русский](Supported-Mods-RU)
-
 NahNoMinimap communicates restrictions to supported clients and reports certain registered channels or packets. Support differs between mods; a notification is evidence of a channel, not proof of how a player used it.
 
 | Mod | Restriction | Detection |

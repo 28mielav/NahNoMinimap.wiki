@@ -1,7 +1,5 @@
 # Configuration
 
-**English** | [Русский](Configuration-RU)
-
 Edit `plugins/NahNoMinimap/config.yml` and run `/nm reload`. Use spaces for YAML indentation. If the configuration is invalid, reload is rejected; check the console.
 
 ## Complete default configuration

@@ -1,7 +1,5 @@
 # NahNoMinimap Wiki
 
-**English** | [Русский](Home-RU)
-
 NahNoMinimap is a server-side Paper plugin for restricting supported map and minimap mods and notifying administrators when supported channels are detected.
 
 This documentation describes the **0.5 beta**, targeting **Minecraft 26.3** on Paper and compatible forks. Feature availability depends on each client mod and its version.

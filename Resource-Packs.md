@@ -1,7 +1,5 @@
 # Resource packs
 
-**English** | [Русский](Resource-Packs-RU)
-
 The resource-pack integration provides customized restriction messages for supported map interfaces and restores the display name of the test block used for the Xaero restriction. Blocking and alerts do not require a resource-pack plugin, but the customized presentation requires a pack that the player accepts.
 
 ```yaml

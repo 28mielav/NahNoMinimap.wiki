@@ -1,7 +1,5 @@
 # Languages
 
-**English** | [Русский](Languages-RU)
-
 The plugin creates editable language files in `plugins/NahNoMinimap/lang/`. The bundled languages are `ru.json` and `en.json`; the default configuration selects Russian.
 
 ```yaml
