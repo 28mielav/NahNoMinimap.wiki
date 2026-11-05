@@ -1,5 +1,7 @@
 # FAQ and troubleshooting
 
+**English** | [Русский](FAQ-and-Troubleshooting-RU)
+
 ## A map is still visible
 
 First check which mod and version actually displays it: more than one map mod can be installed at the same time. Check [Supported Mods](Supported-Mods), `global`, the world settings and the player's bypass permissions. Reconnect after changing restrictions and test with one map mod at a time.

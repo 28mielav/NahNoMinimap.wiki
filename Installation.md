@@ -1,5 +1,7 @@
 # Installation
 
+**English** | [Русский](Installation-RU)
+
 ## Requirements
 
 - Minecraft Java Edition **26.3** server running Paper or a compatible Paper fork. Purpur is a Paper fork, but has not been tested separately.

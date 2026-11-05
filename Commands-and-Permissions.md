@@ -1,5 +1,7 @@
 # Commands and permissions
 
+**English** | [Русский](Commands-and-Permissions-RU)
+
 ## Reload
 
 Run `/nahnominimap reload` or `/nm reload` after changing the configuration or language files. Reload requires `nahnominimap.reload`, which operators have by default. A player receives the result in the action bar; the console receives it in the console.
